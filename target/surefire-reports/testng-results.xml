@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-01T19:27:33 AEST" name="PetSuite" finished-at="2026-07-01T19:27:42 AEST" duration-ms="8611">
+    <groups>
+    </groups>
+    <test started-at="2026-07-01T19:27:33 AEST" name="PetTest" finished-at="2026-07-01T19:27:42 AEST" duration-ms="8611">
+      <class name="api.test.UserTestCases">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.UserTestCases@59309333]" started-at="2026-07-01T19:27:34 AEST" name="setUp" finished-at="2026-07-01T19:27:34 AEST" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test_CreateUser()[pri:1, instance:api.test.UserTestCases@59309333]" started-at="2026-07-01T19:27:34 AEST" name="test_CreateUser" finished-at="2026-07-01T19:27:38 AEST" duration-ms="3231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_CreateUser -->
+        <test-method signature="test_GetUserByName()[pri:2, instance:api.test.UserTestCases@59309333]" started-at="2026-07-01T19:27:38 AEST" name="test_GetUserByName" finished-at="2026-07-01T19:27:39 AEST" duration-ms="1158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_GetUserByName -->
+        <test-method signature="test_UpdateUserByName()[pri:3, instance:api.test.UserTestCases@59309333]" started-at="2026-07-01T19:27:39 AEST" name="test_UpdateUserByName" finished-at="2026-07-01T19:27:41 AEST" duration-ms="2273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_UpdateUserByName -->
+        <test-method signature="test_DeleteUserByName()[pri:4, instance:api.test.UserTestCases@59309333]" started-at="2026-07-01T19:27:41 AEST" name="test_DeleteUserByName" finished-at="2026-07-01T19:27:42 AEST" duration-ms="1088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_DeleteUserByName -->
+      </class> <!-- api.test.UserTestCases -->
+    </test> <!-- PetTest -->
+  </suite> <!-- PetSuite -->
+</testng-results>
